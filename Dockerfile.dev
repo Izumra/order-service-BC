@@ -1,0 +1,13 @@
+FROM scratch 
+
+WORKDIR /service
+
+COPY config config
+COPY build/order_service .
+
+EXPOSE 6001
+
+ENTRYPOINT ["/service/order_service"]
+
+CMD ["--config","config/local.yaml"]
+

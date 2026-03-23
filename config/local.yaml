@@ -1,0 +1,19 @@
+env: "local"
+db:
+  main_creds:
+    host: "order-db"
+    port: 5432
+    database: "order_service"
+    user: "client"
+    password: "s#vEltE18."
+  admin_creds:
+    host: "order-db"
+    port: 5432
+    database: "postgres"
+    user: "postgres"
+    password: "Nk%jTWxMtP.1"
+grpc:
+  port: 6001
+controll_service:
+  port: 6002
+  host: "control-deployment"
